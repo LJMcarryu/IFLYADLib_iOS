@@ -49,7 +49,9 @@ xcodebuild -workspace IFLYADLibManualSimple.xcworkspace \
 
 ## 已验证范围
 
-2026-11-24，固定 SDK `6.5.4`，使用 Xcode 26.2 完成 Debug 的 iOS Simulator arm64 和 iOS 设备 arm64 构建，并核对依赖身份、链接符号、资源及隐私清单。设备架构构建关闭代码签名。未安装或运行 App，未验证广告加载、填充、展示、点击跳转、签名分发、x86_64 或 iOS 11 设备运行。
+2026-12-01，固定 SDK `6.5.10`。通过准备脚本下载并校验七个模块的 XCFramework。使用 Xcode 26.2 完成 Debug 的 arm64 模拟器和设备目标构建，均已核对 App 内的 Core、VideoUI、Reward 资源包和隐私清单。设备目标关闭代码签名。本次验证覆盖安装与构建，广告展示需在实际宿主中联调。
+
+历史构建记录：2026-11-24，固定 SDK `6.5.4`，使用 Xcode 26.2 完成 Debug 的 iOS Simulator arm64 和 iOS 设备 arm64 构建，并核对依赖身份、链接符号、资源及隐私清单。设备架构构建关闭代码签名。未安装或运行 App，未验证广告加载、填充、展示、点击跳转、签名分发、x86_64 或 iOS 11 设备运行。
 
 ## 版本维护
 

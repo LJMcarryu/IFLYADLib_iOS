@@ -4,10 +4,10 @@
 
 ## 先确认升级范围
 
-本次覆盖 Core、VideoUI、Banner、Splash、Interstitial、NativeFeed、Reward 七模块，仍然静态链接。每个 XCFramework 的平台切片从 `.a + Headers` 改为带 `Headers`、`Modules/module.modulemap` 和模块专属伞头的 `.framework`；无需嵌入动态库。`Full` 继续聚合五种广告及其依赖，不是第八个二进制，也不是可替代二进制模块名的导入承诺。
+通用版自 6.4.5 起采用七个静态 framework 模块。仅从 6.4.4 或更早的旧结构升级时，XCFramework 平台切片从 `.a + Headers` 改为带 `Headers`、`Modules/module.modulemap` 和模块专属伞头的 `.framework`；无需嵌入动态库。`Full` 继续聚合五种广告及其依赖，不是第八个二进制，也不是可替代二进制模块名的导入承诺。
 
 
-模块化调整保持公开类、方法和协议签名；跨版本的 NativeFeed 属性调整见[迁移说明](自渲染信息流.md#653-迁移)。旧 `<IFLYADLib/...>` 头路径在本次目标结构中不作为兼容承诺，因此 Objective-C 工程需要修改导入。全部模块和资源锁定同一版本；不要混用新旧模块，或同时链接通用版 与任一导出相同 `IFLY*` 类的整包。
+模块化调整保持公开类、方法和协议签名；跨版本的 NativeFeed 属性调整见[迁移说明](自渲染信息流.md#653-迁移)。仍在使用旧 `<IFLYADLib/...>` 头路径的 Objective-C 工程需要改用所属模块的头文件。已使用模块头的工程可沿用现有导入。全部模块和资源锁定同一版本；不要混用新旧模块，或同时链接通用版 与任一导出相同 `IFLY*` 类的整包。
 
 ## 选择产品与模块
 
@@ -84,7 +84,7 @@ CocoaPods 的 `Full`、`Banner` 等是 subspec 名；本文不承诺 `import Ful
 
 按代码实际使用的类型导入。Core 和格式头分别归属自身模块，格式头引用共享类型时依赖 Core，不重复复制共享头。
 
-| 使用的头 | 旧路径（6.4.4） | 新路径（6.5.0 起，适用于 6.5.10） |
+| 使用的头 | 旧路径（6.4.4） | 模块头路径（6.4.5 起） |
 | --- | --- | --- |
 | 共享类型、配置与工具 | `<IFLYADLib/IFLYAdTypes.h>` 等 | `<IFLYAdCore/IFLYAdTypes.h>` 等；也可使用 `<IFLYAdCore/IFLYAdCore.h>` |
 | Banner | `<IFLYADLib/IFLYBannerAd.h>` | `<IFLYAdBanner/IFLYBannerAd.h>` |

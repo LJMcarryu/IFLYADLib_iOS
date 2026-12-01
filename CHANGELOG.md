@@ -4,7 +4,11 @@
 
 <!-- ifly-release-status: {"version":"6.5.10","status":"FAST_UNVERIFIED","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.5.10/general/fast-release-record.json"} -->
 
-本版尚未完成安装、构建与广告展示验证，请先在宿主 App 中联调。
+- CocoaPods 升级到 6.5.10 时，将 Podfile 中的 SDK 依赖改为同版 TOS Podspec，然后运行 `pod install` 并核对锁文件。Full 和分包写法见[安装与分包](docs/接入指南/安装与分包.md#cocoapods)。
+- 修复自渲染信息流视频在前后台切换或从落地页返回后可能停播的问题。宿主主动暂停的视频仍由宿主恢复。
+- 调整激励视频点击体验，优化内置图片资源。手动集成请同时替换同版 XCFramework 和配套资源。
+
+本版安装与构建验证范围见[接入概览](README.md)。
 
 ## [6.5.5] - 发布说明
 

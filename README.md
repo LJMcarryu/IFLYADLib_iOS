@@ -1,7 +1,7 @@
 # IFLYADLib iOS SDK
 
 <!-- ifly-fast-release-notice:start -->
-当前版本：`6.5.10`。本版尚未完成安装、构建与广告展示验证，请先在宿主 App 中联调。
+当前版本：`6.5.10`。CocoaPods 的 Full 和 Splash + Reward 已完成远程安装。CocoaPods、SwiftPM 和手动集成三个 Full 示例均已通过 arm64 模拟器及设备目标构建，并核对了 App 内的资源和隐私清单。广告加载、展示与点击仍需在实际宿主中联调。
 
 <!-- ifly-release-status: {"version":"6.5.10","status":"FAST_UNVERIFIED","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.5.10/general/fast-release-record.json"} -->
 

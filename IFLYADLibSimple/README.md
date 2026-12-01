@@ -15,7 +15,7 @@
 
 ## 下载与运行
 
-准备 macOS、Xcode、CocoaPods 和一个可用的 iOS Simulator runtime。工程最低部署版本为 iOS 11.0；真机调试需要选择自己的开发者 Team 和 Bundle Identifier。安装依赖需要访问 GitHub 固定 Tag 的 Podspec 和 TOS 下载地址。
+准备 macOS、Xcode、CocoaPods 和一个可用的 iOS Simulator runtime。工程最低部署版本为 iOS 11.0；真机调试需要选择自己的开发者 Team 和 Bundle Identifier。获取示例源码后，执行 `pod install` 即可从 `download-adsdk.voiceads.cn` 获取本版 Podspec 和 SDK 二进制。
 
 首次获取最新示例，在终端执行：
 
@@ -26,7 +26,7 @@ pod install
 open IFLYADLibSimple.xcworkspace
 ```
 
-已有仓库时，进入本目录从 `pod install` 开始。Podfile 通过固定 Tag 的 Podspec 使用 `6.5.10`，默认安装 `Full`；更新示例源码不会自动升级 SDK。
+已有仓库时，进入本目录从 `pod install` 开始。Podfile 使用自有下载域名的同版 Podspec，默认安装 `Full`；更新示例源码不会自动升级 SDK。
 
 1. 在 Xcode 选择 **IFLYADLibSimple** scheme 和一个已安装的 iPhone 模拟器或真机。
 2. 按下方说明替换广告位，真机运行时在 **Signing & Capabilities** 设置签名，再 Build & Run。
@@ -127,7 +127,7 @@ xcodebuild build \
 
 | 现象 | 检查顺序 |
 | --- | --- |
-| Podspec 下载失败、TLS/超时 | 检查网络能否访问 Podspec 和 TOS 发布记录；恢复后重新 `pod install`，确认同版 Tag 已发布后重试 |
+| Podspec 下载失败、TLS/超时 | 核对 Podfile 中的版本和 Podspec URL，确认能访问该 URL 与清单中的 ZIP 下载地址，再运行 `pod install` |
 | 找不到 `IFLYADLib.h` 或某个广告类 | 确认 Pods 安装成功、打开 workspace，且使用 Full；检查是否误删格式 subspec |
 | 重复符号或版本不一致 | 移除手工添加的另一份 SDK；不要同时接入通用版与同名类的定制包 |
 | Show 不可点击 | 检查是否收到 Ready，或实例已被展示、关闭、销毁；重新 Load 新实例 |
@@ -144,4 +144,6 @@ xcodebuild build \
 
 ## 已验证范围
 
-2026-11-24，固定 SDK `6.5.4`，使用 Xcode 26.2 完成 Debug 的 iOS Simulator arm64 和 iOS 设备 arm64 构建，并核对依赖身份、链接符号、资源及隐私清单。设备架构构建关闭代码签名。未安装或运行 App，未验证广告加载、填充、展示、点击跳转、签名分发、x86_64 或 iOS 11 设备运行。
+2026-12-01，固定 SDK `6.5.10`。通过同版 TOS Podspec 安装 Full，并核对了 Podfile.lock。使用 Xcode 26.2 完成 Debug 的 arm64 模拟器和设备目标构建，均已核对 App 内的 Core、VideoUI、Reward 资源包和隐私清单。设备目标关闭代码签名。本次验证覆盖安装与构建，广告展示需在实际宿主中联调。
+
+历史构建记录：2026-11-24，固定 SDK `6.5.4`，使用 Xcode 26.2 完成 Debug 的 iOS Simulator arm64 和 iOS 设备 arm64 构建，并核对依赖身份、链接符号、资源及隐私清单。设备架构构建关闭代码签名。未安装或运行 App，未验证广告加载、填充、展示、点击跳转、签名分发、x86_64 或 iOS 11 设备运行。

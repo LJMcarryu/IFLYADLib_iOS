@@ -3,7 +3,7 @@
 ## 当前版本：6.5.10
 
 <!-- ifly-fast-release-notice:start -->
-当前版本：`6.5.10`。本版尚未完成安装、构建与广告展示验证，请先在宿主 App 中联调。
+当前版本：`6.5.10`。安装与构建结果见[接入概览](README.md)。
 
 <!-- ifly-release-status: {"version":"6.5.10","status":"FAST_UNVERIFIED","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.5.10/general/fast-release-record.json"} -->
 
