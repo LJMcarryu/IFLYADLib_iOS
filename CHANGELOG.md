@@ -294,14 +294,155 @@ SwiftPM 接入须在 App target 添加 `-ObjC`，并按该版本指南加入资�
 
 优化请求处理。
 
-## 更早版本
+## [5.5.0]
 
-`5.4.x`（2025-09 ~ 2025-11）：窗口获取、点击/回调、包体等优化。
+[查看版本标签](https://github.com/LJMcarryu/IFLYADLib_iOS/tree/5.5.0)
 
-`5.0.0`（2025-03-07）：开始支持 CocoaPods 接入。
+## [5.4.8]
 
-更早版本详见 git tag。
+修复部分场景下无法获取自定义窗口的问题。 [历史说明](https://github.com/LJMcarryu/IFLYADLib_iOS/blob/9ed638c61534aac5c9a23cce631450ee5f093128/README.md)
 
+## [5.4.7]
+
+修复部分场景下无法获取自定义窗口的问题。 [历史说明](https://github.com/LJMcarryu/IFLYADLib_iOS/blob/c2f1c1b4d1a65ccf1fbbc2bead21615a6d02a351/README.md)
+
+## [5.4.6]
+
+修复部分场景下无法获取窗口的问题。 [历史说明](https://github.com/LJMcarryu/IFLYADLib_iOS/blob/9ed638c61534aac5c9a23cce631450ee5f093128/README.md)
+
+## [5.4.5]
+
+调整广告点击提示，完善回调说明。 [历史说明](https://github.com/LJMcarryu/IFLYADLib_iOS/blob/9ed638c61534aac5c9a23cce631450ee5f093128/README.md)
+
+## [5.4.4]
+
+调整广告点击提示，完善回调说明。 [历史说明](https://github.com/LJMcarryu/IFLYADLib_iOS/blob/a7721b22371cd41d3e32c09655cab23d3e1d4595/README.md)
+
+## [5.4.3]
+
+[查看版本标签](https://github.com/LJMcarryu/IFLYADLib_iOS/tree/5.4.3)
+
+## [5.4.2]
+
+调整广告点击提示，完善回调说明。 [历史说明](https://github.com/LJMcarryu/IFLYADLib_iOS/blob/c66d6c2507e6b37593e9dc740440d3ee31759cf6/README.md)
+
+## [5.4.1]
+
+调整广告点击提示，完善回调说明。 [历史说明](https://github.com/LJMcarryu/IFLYADLib_iOS/blob/ec1564728c56b18856967142e5a737b229e1b54b/README.md)
+
+## [5.3.1]
+
+[查看版本标签](https://github.com/LJMcarryu/IFLYADLib_iOS/tree/5.3.1)
+
+## [5.3.0]
+
+[查看版本标签](https://github.com/LJMcarryu/IFLYADLib_iOS/tree/5.3.0)
+
+## [5.2.11]
+
+[查看版本标签](https://github.com/LJMcarryu/IFLYADLib_iOS/tree/5.2.11)
+
+## [5.2.10]
+
+[查看版本标签](https://github.com/LJMcarryu/IFLYADLib_iOS/tree/5.2.10)
+
+## [5.2.7]
+
+[查看版本标签](https://github.com/LJMcarryu/IFLYADLib_iOS/tree/5.2.7)
+
+## [5.2.6]
+
+[查看版本标签](https://github.com/LJMcarryu/IFLYADLib_iOS/tree/5.2.6)
+
+## [5.2.5]
+
+新增免除广告按钮，提供模拟器调试库。 [历史说明](https://github.com/LJMcarryu/IFLYADLib_iOS/blob/9ed638c61534aac5c9a23cce631450ee5f093128/README.md)
+
+## [5.2.4]
+
+[查看版本标签](https://github.com/LJMcarryu/IFLYADLib_iOS/tree/5.2.4)
+
+## [5.2.3]
+
+[查看版本标签](https://github.com/LJMcarryu/IFLYADLib_iOS/tree/5.2.3)
+
+## [5.2.2]
+
+[查看版本标签](https://github.com/LJMcarryu/IFLYADLib_iOS/tree/5.2.2)
+
+## [5.2.1]
+
+[查看版本标签](https://github.com/LJMcarryu/IFLYADLib_iOS/tree/5.2.1)
+
+## [5.2.0]
+
+[查看版本标签](https://github.com/LJMcarryu/IFLYADLib_iOS/tree/5.2.0)
+
+## [5.1.3]
+
+[查看版本标签](https://github.com/LJMcarryu/IFLYADLib_iOS/tree/5.1.3)
+
+## [5.1.2]
+
+[查看版本标签](https://github.com/LJMcarryu/IFLYADLib_iOS/tree/5.1.2)
+
+## [5.1.1]
+
+新增开屏广告定制素材回调。 [历史说明](https://github.com/LJMcarryu/IFLYADLib_iOS/blob/9ed638c61534aac5c9a23cce631450ee5f093128/README.md)
+
+## [5.1.0]
+
+开屏广告新增广告方标识。 [历史说明](https://github.com/LJMcarryu/IFLYADLib_iOS/blob/9ed638c61534aac5c9a23cce631450ee5f093128/README.md)
+
+## [5.0.9]
+
+[查看版本标签](https://github.com/LJMcarryu/IFLYADLib_iOS/tree/5.0.9)
+
+## [5.0.8]
+
+SDK 改为静态库。 [历史说明](https://github.com/LJMcarryu/IFLYADLib_iOS/blob/9ed638c61534aac5c9a23cce631450ee5f093128/README.md)
+
+## [5.0.7]
+
+[查看版本标签](https://github.com/LJMcarryu/IFLYADLib_iOS/tree/5.0.7)
+
+## [5.0.6]
+
+[查看版本标签](https://github.com/LJMcarryu/IFLYADLib_iOS/tree/5.0.6)
+
+## [5.0.5]
+
+进一步减小 SDK 包体积。 [历史说明](https://github.com/LJMcarryu/IFLYADLib_iOS/blob/9ed638c61534aac5c9a23cce631450ee5f093128/README.md)
+
+## [5.0.4]
+
+减小 SDK 包体积。 [历史说明](https://github.com/LJMcarryu/IFLYADLib_iOS/blob/9ed638c61534aac5c9a23cce631450ee5f093128/README.md)
+
+## [5.0.3]
+
+优化摇一摇交互。 [历史说明](https://github.com/LJMcarryu/IFLYADLib_iOS/blob/9ed638c61534aac5c9a23cce631450ee5f093128/README.md)
+
+## [5.0.2]
+
+原生广告新增可选参数 `jumperViewController`。 [历史说明](https://github.com/LJMcarryu/IFLYADLib_iOS/blob/5.5.0/README.md#sdk版本发布记录)
+
+## [5.0.1]
+
+提供 SDK 接入示例。 [历史说明](https://github.com/LJMcarryu/IFLYADLib_iOS/blob/9ed638c61534aac5c9a23cce631450ee5f093128/README.md)
+
+## [5.0.0]
+
+开始支持 CocoaPods 接入。 [历史说明](https://github.com/LJMcarryu/IFLYADLib_iOS/blob/f46fc77d9201f5b81fa0b2b2c9a693cad2a91de6/README.md)
+
+## [4.5.3]
+
+[查看版本标签](https://github.com/LJMcarryu/IFLYADLib_iOS/tree/4.5.3)
+
+## [4.5.2]
+
+[查看版本标签](https://github.com/LJMcarryu/IFLYADLib_iOS/tree/4.5.2)
+
+<a id="更早版本"></a>
 
 [6.2.3]: https://github.com/LJMcarryu/IFLYADLib_iOS/releases/tag/6.2.3
 [6.2.2]: https://github.com/LJMcarryu/IFLYADLib_iOS/releases/tag/6.2.2
