@@ -1,5 +1,5 @@
 {
-  "sdkVersion": "6.5.5",
+  "sdkVersion": "6.5.10",
   "demoSourceCommit": "addca9cc6adb55137c535e4ede0c48f624536196",
   "demoSourceDirectory": "IFLYADLibSimple",
   "integration": "swiftpm",

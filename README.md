@@ -1,9 +1,9 @@
 # IFLYADLib iOS SDK
 
 <!-- ifly-fast-release-notice:start -->
-当前版本：`6.5.5`。本版尚未完成安装、构建与广告展示验证，请先在宿主 App 中联调。
+当前版本：`6.5.10`。本版尚未完成安装、构建与广告展示验证，请先在宿主 App 中联调。
 
-<!-- ifly-release-status: {"version":"6.5.5","status":"FAST_UNVERIFIED","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.5.5/general/fast-release-record.json"} -->
+<!-- ifly-release-status: {"version":"6.5.10","status":"FAST_UNVERIFIED","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.5.10/general/fast-release-record.json"} -->
 
 <!-- ifly-fast-release-notice:end -->
 
@@ -41,7 +41,13 @@
 
 ## 安装
 
-首次接入可使用 CocoaPods，按 CocoaPods 官方 trunk 安装固定版本：
+### Swift Package Manager（推荐）
+
+在 Xcode 添加 `https://github.com/LJMcarryu/IFLYADLib_iOS.git`，选择 Exact Version `6.5.10`，按安装指南选择 Product 并配置宿主链接与资源。
+
+### CocoaPods
+
+CocoaPods 使用同版 TOS Podspec：
 
 ```ruby
 source 'https://cdn.cocoapods.org/'
@@ -49,7 +55,7 @@ platform :ios, '11.0'
 
 target 'YourApp' do
   use_frameworks!
-  pod 'IFLYADLib', '6.5.5'
+  pod 'IFLYADLib', :podspec => 'https://download-adsdk.voiceads.cn/ios_sdk/6.5.10/general/IFLYADLib.podspec'
 end
 ```
 
@@ -58,10 +64,10 @@ pod install
 open YourApp.xcworkspace
 ```
 
-该写法安装全部五种格式，CocoaPods 自动配置资源和 `-ObjC`。当前通过 CocoaPods trunk 获取版本清单，二进制仍由 TOS 分发。仅需部分格式时替换为对应 subspec；Core 本身不包含广告形式。
+该写法安装全部五种格式，CocoaPods 自动配置资源和 `-ObjC`。当前通过 CocoaPods 同版 TOS Podspec 获取版本清单，二进制仍由 TOS 分发。仅需部分格式时替换为对应 subspec；Core 本身不包含广告形式。
 
 - [按格式组合 CocoaPods 依赖](docs/接入指南/安装与分包.md#cocoapods)
-- [下载与手动集成](docs/接入指南/安装与分包.md#下载与手动集成)：6.5.5 完整包包含二进制及 `ManualResources`，按格式链接依赖并复制资源及隐私清单。
+- [下载与手动集成](docs/接入指南/安装与分包.md#下载与手动集成)：6.5.10 完整包包含二进制及 `ManualResources`，按格式链接依赖并复制资源及隐私清单。
 
 ## 首次使用
 
@@ -114,15 +120,15 @@ open YourApp.xcworkspace
 
 | 接入方式 | 独立示例 | 首次准备 |
 | --- | --- | --- |
+| SwiftPM | [IFLYADLibSwiftPMSimple](IFLYADLibSwiftPMSimple/README.md) | 打开 workspace，解析远程 6.5.10 包 |
 | CocoaPods | [IFLYADLibSimple](IFLYADLibSimple/README.md) | 在示例目录运行 `pod install` |
-| SwiftPM | [IFLYADLibSwiftPMSimple](IFLYADLibSwiftPMSimple/README.md) | 打开 workspace，解析远程 6.5.5 包 |
 | 手动集成 | [IFLYADLibManualSimple](IFLYADLibManualSimple/README.md) | 运行示例内 `准备SDK.py`，再打开 workspace |
 
-三种接入示例的依赖均固定为 SDK `6.5.5`；各方式的验证范围见对应示例 README，接入后仍需在实际宿主 App 中验证广告展示与业务流程。
+三种接入示例的依赖均固定为 SDK `6.5.10`；各方式的验证范围见对应示例 README，接入后仍需在实际宿主 App 中验证广告展示与业务流程。
 
 ## 示例工程
 
-[`IFLYADLibSimple`](IFLYADLibSimple/README.md) 提供五种格式、六个页面。指南包含下载运行、广告位配置、页面操作与预期结果。该 CocoaPods 示例依赖固定为 `6.5.5`；请按同版发布回执进行联调，并保留自己的隐私流程和业务生命周期。
+[`IFLYADLibSimple`](IFLYADLibSimple/README.md) 提供五种格式、六个页面。指南包含下载运行、广告位配置、页面操作与预期结果。该 CocoaPods 示例依赖固定为 `6.5.10`；请按同版发布回执进行联调，并保留自己的隐私流程和业务生命周期。
 
 ## 常见问题
 

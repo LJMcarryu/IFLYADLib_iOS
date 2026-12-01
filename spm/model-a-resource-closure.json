@@ -48,7 +48,7 @@
         {
           "rule": "copy",
           "path": "IFLYADLibCoreResources.bundle",
-          "fileCount": 6
+          "fileCount": 5
         }
       ]
     },
@@ -62,7 +62,7 @@
         {
           "rule": "copy",
           "path": "IFLYADLibVideoUIResources.bundle",
-          "fileCount": 19
+          "fileCount": 8
         }
       ]
     },
@@ -111,7 +111,7 @@
         {
           "rule": "copy",
           "path": "IFLYADLibRewardResources.bundle",
-          "fileCount": 36
+          "fileCount": 3
         }
       ]
     },
