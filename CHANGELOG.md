@@ -1,5 +1,13 @@
 # 更新日志
 
+## [6.6.0] - 发布说明
+
+开屏图片按展示区域适配。留白较大时完整显示图片，并用同图模糊背景填充留白。
+
+激励视频支持边播边缓存，短暂断网后可恢复加载。媒体继续在收到 `rewardVideoAdDidReady:` 后展示。
+
+更新激励广告的提前领取、退出挽留和领奖提示，修复从弹窗或落地页返回后视频可能停播的问题。
+
 ## [6.5.10] - 发布说明
 
 <!-- ifly-release-status: {"version":"6.5.10","status":"FAST_UNVERIFIED","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.5.10/general/fast-release-record.json"} -->
