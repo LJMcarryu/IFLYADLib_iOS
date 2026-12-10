@@ -381,7 +381,7 @@
 			repositoryURL = "https://github.com/LJMcarryu/IFLYADLib_iOS.git";
 			requirement = {
 				kind = exactVersion;
-				version = "6.5.10";
+				version = "6.6.0";
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

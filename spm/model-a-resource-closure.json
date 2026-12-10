@@ -111,7 +111,7 @@
         {
           "rule": "copy",
           "path": "IFLYADLibRewardResources.bundle",
-          "fileCount": 3
+          "fileCount": 5
         }
       ]
     },
