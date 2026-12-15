@@ -2,7 +2,7 @@
   "podspecDelivery": "tos",
   "schemaVersion": 4,
   "distributionBackend": "tos",
-  "phase": "FROZEN",
+  "phase": "CLOSED",
   "version": "6.6.2-beta.1",
   "channel": "general",
   "repository": "LJMcarryu/IFLYADLib_iOS",
@@ -78,5 +78,8 @@
       "sha256": "ffd0eeba2724f7597aa02a8e2e95555c609c252e35a5bda5e0d3c5638e18442a",
       "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/general/IFLYADLib.podspec"
     }
-  ]
+  ],
+  "distributionRevisionId": "8ff370bcc7fbb00573ebf2ac295aec1cee8befb8cfed8caf038ae999c5b67dca",
+  "verifyReceiptSha256": "ccfd75cca3552a138680355426e69f9f4df7e89a9af3d20930177d41737074b7",
+  "tagCommit": "9ff2ed417f91428c64314098815621f3ada36653"
 }
