@@ -40,5 +40,5 @@ public final class SDKModuleConsumer: NSObject, IFLYBannerAdDelegate,
 #endif
 
 public enum ReleaseConsumer {
-    public static let verificationMarker = "IFLYADLib-6.6.0"
+    public static let verificationMarker = "IFLYADLib-6.6.2-beta.1"
 }

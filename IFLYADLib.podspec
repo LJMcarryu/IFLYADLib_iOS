@@ -2,11 +2,11 @@
 
 Pod::Spec.new do |s|
   s.name = 'IFLYADLib'
-  s.version = '6.6.0'
+  s.version = '6.6.2-beta.1'
   s.summary = '讯飞广告 iOS SDK，支持按广告形式组合接入。'
   s.homepage = 'https://github.com/LJMcarryu/IFLYADLib_iOS'
   s.author = 'LJMcarryu'
-  s.source = { :http => 'https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/general/IFLYADLib-modelA-6.6.0.zip', :sha256 => '19e4c319fbd5891c3a6f3371a11c7cbe7fd546a39536b3fbf4f0c0a7401a4790' }
+  s.source = { :http => 'https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/general/IFLYADLib-modelA-6.6.2-beta.1.zip', :sha256 => '6ec200e745a1871186665f893d2f3aad4a7b102dda5b4cc24971be24383e781a' }
   s.license = { :type => 'MIT', :file => 'LICENSE' }
   s.platform = :ios, '11.0'
   s.static_framework = true

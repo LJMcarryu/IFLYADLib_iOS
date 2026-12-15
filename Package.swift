@@ -22,38 +22,38 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "IFLYAdCore",
-            url: "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/general/IFLYAdCore.xcframework.zip",
-            checksum: "c0839fd7de2cec9f0d879ceac8051f2d02718fa4f04a9a1d50a22cb78e4dc0a4"
+            url: "https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/general/IFLYAdCore.xcframework.zip",
+            checksum: "e471a5da8ca1c88ac70855baee829909cf87abca3ca922f79d2e20e3584fe8fc"
         ),
         .binaryTarget(
             name: "IFLYAdVideoUI",
-            url: "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/general/IFLYAdVideoUI.xcframework.zip",
-            checksum: "522745d153b1b1a115a56776a51cb2211e00aefa6db72c7bebba270c9e118ba9"
+            url: "https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/general/IFLYAdVideoUI.xcframework.zip",
+            checksum: "5566a533135a58d71e34bb7dd0e8ecc59d86576797510342d4e454f886977811"
         ),
         .binaryTarget(
             name: "IFLYAdBanner",
-            url: "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/general/IFLYAdBanner.xcframework.zip",
-            checksum: "95aab96f34be81309cd6faf1d4b36d40c719c68c8a1d16ffaec8c033099661e6"
+            url: "https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/general/IFLYAdBanner.xcframework.zip",
+            checksum: "db1aa532ab74503baa6d400f8bb0c7ec0d975d09f855799b4d4122c43ec62999"
         ),
         .binaryTarget(
             name: "IFLYAdSplash",
-            url: "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/general/IFLYAdSplash.xcframework.zip",
-            checksum: "5aa25bcfc50de897d92c5d49bddccb5d940c7785f03ed465d5e9aee41b3cca5a"
+            url: "https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/general/IFLYAdSplash.xcframework.zip",
+            checksum: "79c9ed25db2224522da996d1cf6ddd016dd1073e497c298cb55dc5abc52fc269"
         ),
         .binaryTarget(
             name: "IFLYAdInterstitial",
-            url: "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/general/IFLYAdInterstitial.xcframework.zip",
-            checksum: "18eeb873a7b3e1a4beeaf0aa38ec0e98a2c2bc545f9f66afb63737d55e1a69de"
+            url: "https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/general/IFLYAdInterstitial.xcframework.zip",
+            checksum: "d518b9e52351d198e63c7fea41d6ba27167f94640eac2d9c7b4fd99aea6f049e"
         ),
         .binaryTarget(
             name: "IFLYAdNativeFeed",
-            url: "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/general/IFLYAdNativeFeed.xcframework.zip",
-            checksum: "cba871dfd39588144a560bca2c6231b7fd120696e4e88aa7c4b350476fcb640b"
+            url: "https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/general/IFLYAdNativeFeed.xcframework.zip",
+            checksum: "b44e4f7862376f2b950b45e644d8d2f463479ab872d83ee77116d93acf57c67d"
         ),
         .binaryTarget(
             name: "IFLYAdReward",
-            url: "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/general/IFLYAdReward.xcframework.zip",
-            checksum: "70dfc202e80cd4f30124f3b1f270c1be8655400e3ffeb3ee56b9f80593bec50f"
+            url: "https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/general/IFLYAdReward.xcframework.zip",
+            checksum: "f838ca9b5c7df2ee1e0a85834dec1ed005a105ed6c23ec772696cbc08a2ebb0e"
         ),
         .target(
             name: "Core",
