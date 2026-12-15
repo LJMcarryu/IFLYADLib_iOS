@@ -1,99 +1,82 @@
 {
-  "schemaVersion": 5,
-  "mode": "fast",
+  "podspecDelivery": "tos",
+  "schemaVersion": 4,
   "distributionBackend": "tos",
-  "phase": "FAST_PUBLISHED",
-  "verification": "not-run",
-  "version": "6.6.0",
+  "phase": "FROZEN",
+  "version": "6.6.2-beta.1",
   "channel": "general",
   "repository": "LJMcarryu/IFLYADLib_iOS",
-  "releaseRecordUrl": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/general/fast-release-record.json",
+  "artifactCandidateId": "0e84836dcf4bbb7bd833feca4b487f1f9e1451a104d1851685f512954ec14e50",
+  "binarySourceCommit": "b4970188f76986f46231d20184ce00509bad9290",
+  "releaseMetadataCommit": "0957877aa6251463b3161cc810dfe108f7853ffb",
+  "uploadInventorySha256": "c420378cb029b50deab1bda3b573595efe2bdd4928876479554af64665956a1b",
+  "channelInventorySha256": "4f8546fd0114b964c6abac33c02e2ec7690490d35b311f17a9cd3c16b8571448",
   "assets": [
     {
-      "name": "IFLYADLib-modelA-6.6.0.zip",
-      "size": 4814125,
-      "sha256": "19e4c319fbd5891c3a6f3371a11c7cbe7fd546a39536b3fbf4f0c0a7401a4790",
-      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/general/IFLYADLib-modelA-6.6.0.zip",
-      "key": "ios_sdk/6.6.0/general/IFLYADLib-modelA-6.6.0.zip"
-    },
-    {
-      "name": "IFLYAdBanner.xcframework.zip",
-      "size": 221585,
-      "sha256": "95aab96f34be81309cd6faf1d4b36d40c719c68c8a1d16ffaec8c033099661e6",
-      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/general/IFLYAdBanner.xcframework.zip",
-      "key": "ios_sdk/6.6.0/general/IFLYAdBanner.xcframework.zip"
-    },
-    {
       "name": "IFLYAdCore.xcframework.zip",
-      "size": 2183511,
-      "sha256": "c0839fd7de2cec9f0d879ceac8051f2d02718fa4f04a9a1d50a22cb78e4dc0a4",
-      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/general/IFLYAdCore.xcframework.zip",
-      "key": "ios_sdk/6.6.0/general/IFLYAdCore.xcframework.zip"
-    },
-    {
-      "name": "IFLYAdInterstitial.xcframework.zip",
-      "size": 314830,
-      "sha256": "18eeb873a7b3e1a4beeaf0aa38ec0e98a2c2bc545f9f66afb63737d55e1a69de",
-      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/general/IFLYAdInterstitial.xcframework.zip",
-      "key": "ios_sdk/6.6.0/general/IFLYAdInterstitial.xcframework.zip"
-    },
-    {
-      "name": "IFLYAdNativeFeed.xcframework.zip",
-      "size": 514825,
-      "sha256": "cba871dfd39588144a560bca2c6231b7fd120696e4e88aa7c4b350476fcb640b",
-      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/general/IFLYAdNativeFeed.xcframework.zip",
-      "key": "ios_sdk/6.6.0/general/IFLYAdNativeFeed.xcframework.zip"
-    },
-    {
-      "name": "IFLYAdReward.xcframework.zip",
-      "size": 721955,
-      "sha256": "70dfc202e80cd4f30124f3b1f270c1be8655400e3ffeb3ee56b9f80593bec50f",
-      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/general/IFLYAdReward.xcframework.zip",
-      "key": "ios_sdk/6.6.0/general/IFLYAdReward.xcframework.zip"
-    },
-    {
-      "name": "IFLYAdSplash.xcframework.zip",
-      "size": 488830,
-      "sha256": "5aa25bcfc50de897d92c5d49bddccb5d940c7785f03ed465d5e9aee41b3cca5a",
-      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/general/IFLYAdSplash.xcframework.zip",
-      "key": "ios_sdk/6.6.0/general/IFLYAdSplash.xcframework.zip"
+      "size": 2049861,
+      "sha256": "e471a5da8ca1c88ac70855baee829909cf87abca3ca922f79d2e20e3584fe8fc",
+      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/general/IFLYAdCore.xcframework.zip"
     },
     {
       "name": "IFLYAdVideoUI.xcframework.zip",
-      "size": 230932,
-      "sha256": "522745d153b1b1a115a56776a51cb2211e00aefa6db72c7bebba270c9e118ba9",
-      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/general/IFLYAdVideoUI.xcframework.zip",
-      "key": "ios_sdk/6.6.0/general/IFLYAdVideoUI.xcframework.zip"
+      "size": 230934,
+      "sha256": "5566a533135a58d71e34bb7dd0e8ecc59d86576797510342d4e454f886977811",
+      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/general/IFLYAdVideoUI.xcframework.zip"
     },
     {
-      "name": "binary-targets.remote.swift",
-      "size": 1579,
-      "sha256": "70d9f69ab8b0dd836cc61c0355f9d9a6037b865c90d3537039e9ee94e9f60aa4",
-      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/general/binary-targets.remote.swift",
-      "key": "ios_sdk/6.6.0/general/binary-targets.remote.swift"
+      "name": "IFLYAdBanner.xcframework.zip",
+      "size": 222104,
+      "sha256": "db1aa532ab74503baa6d400f8bb0c7ec0d975d09f855799b4d4122c43ec62999",
+      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/general/IFLYAdBanner.xcframework.zip"
+    },
+    {
+      "name": "IFLYAdSplash.xcframework.zip",
+      "size": 489042,
+      "sha256": "79c9ed25db2224522da996d1cf6ddd016dd1073e497c298cb55dc5abc52fc269",
+      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/general/IFLYAdSplash.xcframework.zip"
+    },
+    {
+      "name": "IFLYAdInterstitial.xcframework.zip",
+      "size": 314783,
+      "sha256": "d518b9e52351d198e63c7fea41d6ba27167f94640eac2d9c7b4fd99aea6f049e",
+      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/general/IFLYAdInterstitial.xcframework.zip"
+    },
+    {
+      "name": "IFLYAdNativeFeed.xcframework.zip",
+      "size": 514810,
+      "sha256": "b44e4f7862376f2b950b45e644d8d2f463479ab872d83ee77116d93acf57c67d",
+      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/general/IFLYAdNativeFeed.xcframework.zip"
+    },
+    {
+      "name": "IFLYAdReward.xcframework.zip",
+      "size": 864986,
+      "sha256": "f838ca9b5c7df2ee1e0a85834dec1ed005a105ed6c23ec772696cbc08a2ebb0e",
+      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/general/IFLYAdReward.xcframework.zip"
+    },
+    {
+      "name": "IFLYADLib-modelA-6.6.2-beta.1.zip",
+      "size": 4823455,
+      "sha256": "6ec200e745a1871186665f893d2f3aad4a7b102dda5b4cc24971be24383e781a",
+      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/general/IFLYADLib-modelA-6.6.2-beta.1.zip"
     },
     {
       "name": "checksums.txt",
-      "size": 1451,
-      "sha256": "d115dc22182793a80418a28bce779ce22b4a29b76ae0a8f2ab5f77760b688580",
-      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/general/checksums.txt",
-      "key": "ios_sdk/6.6.0/general/checksums.txt"
+      "size": 1458,
+      "sha256": "e677501616ab5db79b1dbd785ad5fbdbba88023471e8ac423af315276db99809",
+      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/general/checksums.txt"
+    },
+    {
+      "name": "binary-targets.remote.swift",
+      "size": 1628,
+      "sha256": "8b0732d01a7cf523f3b802d586fce105e87249f1861fc6eb3f1ac779a2a48ee9",
+      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/general/binary-targets.remote.swift"
     },
     {
       "name": "IFLYADLib.podspec",
-      "size": 2397,
-      "sha256": "5af1e03747321966850f5531dffd59ce9b07ef839c0eec82e343be9291c86f24",
-      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/general/IFLYADLib.podspec",
-      "key": "ios_sdk/6.6.0/general/IFLYADLib.podspec"
+      "size": 2418,
+      "sha256": "ffd0eeba2724f7597aa02a8e2e95555c609c252e35a5bda5e0d3c5638e18442a",
+      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/general/IFLYADLib.podspec"
     }
-  ],
-  "podspecDelivery": "tos",
-  "tosPodspec": {
-    "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/general/IFLYADLib.podspec",
-    "sha256": "5af1e03747321966850f5531dffd59ce9b07ef839c0eec82e343be9291c86f24",
-    "status": "verified"
-  },
-  "cocoapodsTrunk": {
-    "status": "not-in-scope"
-  }
+  ]
 }
