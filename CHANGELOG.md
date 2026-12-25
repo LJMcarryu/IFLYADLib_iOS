@@ -1,10 +1,18 @@
 # 更新日志
 
 <!-- ifly-formal-metadata:start -->
-当前版本：`6.6.2-beta.1`。发布状态与验证范围以 `release-state.json` 和本版发布记录为准。
+当前版本：`6.6.2-beta.2`。发布状态与验证范围以 `release-state.json` 和本版发布记录为准。
 
-<!-- ifly-release-status: {"version":"6.6.2-beta.1","status":"FORMAL","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/general/release-record.json"} -->
+<!-- ifly-release-status: {"version":"6.6.2-beta.2","status":"FORMAL","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.2/general/release-record.json"} -->
 <!-- ifly-formal-metadata:end -->
+
+## [6.6.2-beta.2] - 发布说明
+
+修复插屏视频广告跳转其他 App 或切到后台后返回可能停播的问题。
+
+开屏广告增加响应缓存兜底，无填充时优先复用未展示库存；优化广告加载与视频首帧表现。
+
+摇一摇广告触发灵敏度微调。接入方式与公开 API 不变，无需迁移。
 
 ## [6.6.2-beta.1] - 发布说明
 
